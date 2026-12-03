@@ -47,23 +47,6 @@ buildNumber.properties
 *.iml
 out/
 
-# Eclipse
-.classpath
-.project
-.settings/
-
-# NetBeans
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-
-# OS
-.DS_Store
-Thumbs.db
-desktop.ini
-
 # Temp
 *.tmp
 *.temp
