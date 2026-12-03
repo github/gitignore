@@ -44,10 +44,8 @@ buildNumber.properties
 !gradle/wrapper/gradle-wrapper.jar
 
 # IDEs
-.idea/
 *.iml
 out/
-.vscode/
 
 # Eclipse
 .classpath
