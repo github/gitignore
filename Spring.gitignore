@@ -43,10 +43,6 @@ buildNumber.properties
 .gradle/
 !gradle/wrapper/gradle-wrapper.jar
 
-# IDEs
-*.iml
-out/
-
 # Temp
 *.tmp
 *.temp
