@@ -51,7 +51,12 @@ out/
 *.tmp
 *.temp
 
+# Spring Tools
+.sts4-cache
+.springBeans
+
 # Env / secrets
 .env
 .env.local
 .env.*.local
+*.properties.local
