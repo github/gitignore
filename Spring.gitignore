@@ -47,9 +47,6 @@ buildNumber.properties
 *.tmp
 *.temp
 
-# Spring Tools
-.sts4-cache
-.springBeans
 
 # Env / secrets
 .env
