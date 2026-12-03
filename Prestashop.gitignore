@@ -4,7 +4,11 @@
 *.log
 
 # Cache
-/cache/*
+/cache/**
+# Let Git reach the listed files while skipping deeper generated directories.
+!/cache/*/
+!/cache/smarty/cache/
+!/cache/smarty/compile/
 !/cache/.htaccess
 !/cache/cachefs/index.php
 !/cache/deprecated.txt
