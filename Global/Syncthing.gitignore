@@ -1,6 +1,9 @@
 # Syncthing caches
 .stversions
 
+# Local folder marker
+.stfolder/
+
 # Temporary files created during synchronization
 .syncthing.*.tmp
 ~syncthing~*.tmp
