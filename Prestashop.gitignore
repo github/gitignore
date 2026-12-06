@@ -30,6 +30,9 @@
 
 # Images
 /img/*
+# Let Git reach the listed files in image subdirectories.
+!/img/*/
+/img/*/*
 !/img/.htaccess
 !/img/index.php
 !/img/404.gif
@@ -53,13 +56,13 @@
 !/img/c/index.php
 !/img/cms/index.php
 !/img/co/index.php
-!/img/jquery-ui
+!/img/jquery-ui/**
 !/img/l/index.php
 !/img/m/index.php
 !/img/os/index.php
 !/img/p/index.php
 !/img/s/index.php
-!/img/scenes
+!/img/scenes/**
 !/img/st/index.php
 !/img/su/index.php
 !/img/t/index.php
@@ -77,6 +80,8 @@
 
 /admin-dev/autoupgrade/*
 !/admin-dev/autoupgrade/index.php
+!/admin-dev/autoupgrade/backup/
+/admin-dev/autoupgrade/backup/*
 !/admin-dev/autoupgrade/backup/index.php
 
 /admin-dev/backups/*
@@ -110,6 +115,8 @@ config/settings.inc.php
 config/settings.old.php
 config/xml/*
 config/themes/*
+!config/xml/themes/
+config/xml/themes/*
 !config/xml/themes/default.xml
 themes/*/config/settings_*.json
 app/config/parameters.old.yml
