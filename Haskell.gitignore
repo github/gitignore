@@ -8,6 +8,10 @@ cabal-dev
 *.chs.h
 *.dyn_o
 *.dyn_hi
+*.p_o
+*.p_hi
+*.p_dyn_o
+*.p_dyn_hi
 .hpc
 .hsenv
 .cabal-sandbox/
