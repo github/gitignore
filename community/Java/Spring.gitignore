@@ -1,0 +1,59 @@
+# Compiled class file
+*.class
+
+# Logs
+*.log
+logs/
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Build
+target/
+build/
+**/build/
+!**/src/**/build/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+
+# Gradle
+.gradle/
+.gradletasknamecache
+!gradle/wrapper/gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Temp
+*.tmp
+*.temp
+
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.properties.local
