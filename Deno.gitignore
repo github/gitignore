@@ -2,7 +2,7 @@
 # https://deno.com/
 
 # Cache directory (when using project-local DENO_DIR)
-# https://docs.deno.com/runtime/fundamentals/setup/#deno_dir
+# https://docs.deno.com/runtime/getting_started/installation/#cache-location
 .deno/
 
 # Coverage reports
