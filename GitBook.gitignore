@@ -4,7 +4,7 @@
 
 ## Dependency directory
 ## Commenting this out is preferred by some people, see
-## https://docs.npmjs.com/misc/faq#should-i-check-my-node_modules-folder-into-git
+## https://web.archive.org/web/20151125135410/https://docs.npmjs.com/misc/faq#should-i-check-my-node-modules-folder-into-git
 node_modules
 
 # Book build output
