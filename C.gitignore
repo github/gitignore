@@ -43,7 +43,8 @@
 *.pdb
 
 # Kernel Module Compile Results
-*.mod*
+*.mod
+*.mod.c
 *.cmd
 .tmp_versions/
 modules.order
