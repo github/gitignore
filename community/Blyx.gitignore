@@ -1,0 +1,14 @@
+# Blyx compiler build outputs and generated documentation (`blyx build`, `blyx doc`)
+/target/
+
+# Incremental native build receipts (`blyx build --incremental`)
+.blyx-build/
+
+# Installed Nest package dependencies (`nest add`)
+/vendor/
+
+# Windows CodeView debug symbols (`blyx build --debuginfo`)
+blyx-*.pdb
+
+# Compiled Windows executables
+*.exe
