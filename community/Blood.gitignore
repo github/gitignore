@@ -1,0 +1,23 @@
+# Blood: https://github.com/anomalyco/blood
+
+# Build directory
+.blood/
+
+# Executables
+*.exe
+# On macOS and Linux, uncomment and replace my_app with the executable name.
+# /my_app
+
+# Object files and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exp
+
+# Debug symbols
+*.pdb
+*.dSYM/
