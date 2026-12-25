@@ -11,6 +11,7 @@ CTestTestfile.cmake
 _CPack_Packages/
 _deps
 CMakeUserPresets.json
+**/.cmake/api/v1/reply/
 
 # CLion
 #  JetBrains specific template is maintained in a separate JetBrains.gitignore that can
