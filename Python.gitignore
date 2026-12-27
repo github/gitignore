@@ -1,3 +1,13 @@
+# Keep Python modules in lib packages under src
+lib/
+!src/**/lib/
+src/**/lib/**
+!src/**/lib/**/[!.]*/
+!src/**/lib/**/[!.]*.py
+# Exclude virtual environment libraries
+src/**/lib/python[0-9].*/
+src/**/lib/**/site-packages/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -14,7 +24,6 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
 lib64/
 parts/
 sdist/
