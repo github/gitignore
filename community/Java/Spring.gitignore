@@ -44,7 +44,7 @@ buildNumber.properties
 # Gradle
 .gradle/
 .gradletasknamecache
-!gradle/wrapper/gradle-wrapper.jar
+!**/gradle/wrapper/gradle-wrapper.jar
 !gradle-wrapper.properties
 
 # Temp
