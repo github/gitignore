@@ -5,15 +5,26 @@
 #
 # MPLABX Version Control:-
 # https://developerhelp.microchip.com/xwiki/bin/view/software-tools/ides/x/version-control/working-with-version-control/
+#
+# Keep the / and !/ rules only when this file is in an MPLAB X project directory.
 #-----------------------------------------------------------------------------
 
 # MPLAB X (NetBeans) Project files
+/nbproject/private/
+/nbproject/Makefile-*
+/nbproject/Package-*
+!/nbproject/*.xml
+
 **/*.X/nbproject/private/
 **/*.X/nbproject/Makefile-*
 **/*.X/nbproject/Package-*
 !**/*.X/nbproject/*.xml
 
 # MPLAB X Generated Files and Build Output
+/.generated_files/
+/build/
+/dist/
+
 **/*.X/.generated_files/
 **/*.X/build/
 **/*.X/dist/
