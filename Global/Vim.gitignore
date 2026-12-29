@@ -1,7 +1,7 @@
 # Swap
-[._]*.s[a-v][a-z]
-# comment out the next line if you don't need vector files
-!*.svg
+# Leave .svg files to the project's own ignore rules
+[._]*.s[a-u][a-z]
+[._]*.sv[a-fh-z]
 [._]*.sw[a-p]
 [._]s[a-rt-v][a-z]
 [._]ss[a-gi-z]
