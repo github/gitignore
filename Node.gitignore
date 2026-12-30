@@ -128,6 +128,12 @@ dist
 # Stores Visual Studio Code versions used for testing Visual Studio Code extensions
 .vscode-test
 
+# Playwright test output and saved sign-in state (https://playwright.dev/)
+test-results/
+playwright-report/
+blob-report/
+**/playwright/.auth/
+
 # pnpm
 .pnpm-store
 
