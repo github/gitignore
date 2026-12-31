@@ -6,6 +6,7 @@ Testing
 Makefile
 cmake_install.cmake
 install_manifest.txt
+install_manifest_*.txt
 compile_commands.json
 CTestTestfile.cmake
 _CPack_Packages/
