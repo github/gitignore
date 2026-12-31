@@ -59,6 +59,12 @@ Build/*
 Build/*/**
 !Build/*/PakBlacklist*.txt
 
+# Android manifest additions and overrides
+!Build/Android/ManifestApplicationAdditions.txt
+!Build/Android/ManifestActivityAdditions.txt
+!Build/Android/ManifestRequirementsAdditions.txt
+!Build/Android/ManifestRequirementsOverride.txt
+
 # Don't ignore icon files in Build
 !Build/**/*.ico
 

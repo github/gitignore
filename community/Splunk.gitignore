@@ -1,5 +1,5 @@
 # gitignore template for Splunk apps
-# documentation: http://docs.splunk.com/Documentation/Splunk/6.2.3/admin/Defaultmetaconf
+# documentation: https://help.splunk.com/en/splunk-enterprise/administer/admin-manual/10.6/configuration-file-reference/10.6.0-configuration-file-reference/default.meta.conf
 
 # Splunk local meta file
 local.meta

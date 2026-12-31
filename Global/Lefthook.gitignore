@@ -12,5 +12,5 @@
 /.config/lefthook-local.yaml
 /.config/lefthook-local.yml
 
-# https://lefthook.dev/configuration/source_dir_local.html
+# https://lefthook.dev/configuration/source_dir_local/
 /.lefthook-local/

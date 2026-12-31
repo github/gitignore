@@ -3,3 +3,4 @@
 *.gcno
 *.gcda
 *.gcov
+*.gcov.json.gz
