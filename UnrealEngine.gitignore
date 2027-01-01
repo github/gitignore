@@ -57,6 +57,7 @@ Build/*
 # Whitelist PakBlacklist-<BuildConfiguration>.txt files
 !Build/*/
 Build/*/**
+!Build/*/**/
 !Build/*/PakBlacklist*.txt
 
 # Android manifest additions and overrides
