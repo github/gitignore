@@ -11,6 +11,9 @@
 *.gch
 *.pch
 
+# GCC compiled module cache
+gcm.cache/
+
 # Linker files
 *.ilk
 
