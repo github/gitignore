@@ -9,6 +9,8 @@ install_manifest.txt
 install_manifest_*.txt
 compile_commands.json
 CTestTestfile.cmake
+CTestConfiguration.ini
+DartConfiguration.tcl
 _CPack_Packages/
 _deps
 CMakeUserPresets.json
