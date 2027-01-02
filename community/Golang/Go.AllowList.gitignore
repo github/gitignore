@@ -11,6 +11,7 @@
 !/.gitignore
 
 !*.go
+!*.s
 !go.sum
 !go.mod
 
