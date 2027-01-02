@@ -65,6 +65,11 @@ Build/*/**
 !Build/Android/ManifestRequirementsAdditions.txt
 !Build/Android/ManifestRequirementsOverride.txt
 
+# Android icons and launch images
+!Build/Android/res/
+!Build/Android/res/drawable*/
+!Build/Android/res/drawable*/*.png
+
 # Don't ignore icon files in Build
 !Build/**/*.ico
 
